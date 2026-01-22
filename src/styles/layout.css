@@ -1,0 +1,164 @@
+/* Layout */
+.app-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background-color: var(--color-bg-body);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 280px;
+    background-color: var(--color-bg-sidebar);
+    border-right: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-lg);
+    flex-shrink: 0;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--color-primary);
+    color: white;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: var(--spacing-md);
+}
+
+.profile-btn {
+    background: none;
+    border: none;
+    font-weight: 600;
+    font-size: var(--font-size-md);
+    color: var(--color-text-main);
+}
+
+/* Calendar Widget */
+.calendar-widget {
+    margin-bottom: var(--spacing-xl);
+}
+
+.calendar-header {
+    font-weight: 600;
+    margin-bottom: var(--spacing-md);
+    display: flex;
+    justify-content: space-between;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.cal-day-name {
+    color: var(--color-text-muted);
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.cal-day {
+    width: 24px;
+    height: 24px;
+    line-height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: var(--color-text-secondary);
+}
+
+.cal-day:hover {
+    background-color: var(--color-bg-hover);
+}
+
+.cal-day.active {
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: 600;
+}
+
+.cal-day.pad {
+    pointer-events: none;
+}
+
+/* Nav */
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 12px;
+    background: none;
+    border: none;
+    border-radius: var(--radius-md);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-md);
+    font-weight: 500;
+    text-align: left;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-item:hover {
+    background-color: var(--color-bg-hover);
+    color: var(--color-text-main);
+}
+
+.nav-item.active {
+    background-color: #e0e0e0;
+    /* Distinct active state for light theme */
+    color: var(--color-text-main);
+    font-weight: 600;
+}
+
+/* Update active style to match reference more closely - usually creates a selection pill */
+.nav-item.active {
+    background-color: #e5e5e5;
+}
+
+
+.nav-icon {
+    margin-right: var(--spacing-md);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-badge {
+    margin-left: auto;
+    font-size: 12px;
+    background-color: #e5e5e5;
+    padding: 2px 6px;
+    border-radius: 10px;
+}
+
+.nav-divider {
+    height: 1px;
+    background-color: var(--color-border);
+    margin: var(--spacing-md) 0;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-xl) 40px;
+    /* More padding horizontal */
+    overflow-y: auto;
+}
